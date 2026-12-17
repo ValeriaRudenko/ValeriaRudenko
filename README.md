@@ -1,6 +1,6 @@
 # Hi, I'm Valeriia Rudenko 👋
 
-Software Engineer building **Android (Kotlin)** applications, **Full-Stack Web** services, and **data/security** tools.
+Software & AI Engineer building **AI-powered systems**, **Android (Kotlin)** applications, **Full-Stack Web** services, and **data/security** tools.
 
 ### 🛠 Tech Stack
 - **Mobile:** Kotlin, Android SDK, Jetpack Compose
