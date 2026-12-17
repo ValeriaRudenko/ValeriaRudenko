@@ -13,5 +13,5 @@ Software Engineer building **Android (Kotlin)** applications, **Full-Stack Web**
 - [**Flower-Shop**](https://github.com/ValeriaRudenko/Flower-Shop) — Full-stack flower e-shop with custom bouquet builder, user accounts, and admin panel.
 - [**SocialMediaWebsiteForPets**](https://github.com/ValeriaRudenko/SocialMediaWebsiteForPets) — Full-stack social media web application for pet owners.
 - [**android-words-learning-app**](https://github.com/ValeriaRudenko/android-words-learning-app) — Kotlin Android vocabulary-learning app with an accompanying web server.
-- [**ObserverPaternVintedAPI**](https://github.com/ValeriaRudenko/ObserverPaternVintedAPI) — Java MVC & Observer pattern desktop app visualizing Vinted API data.
-- [**project-interfaces-inteligentes-**](https://github.com/ValeriaRudenko/project-interfaces-inteligentes-) — Unity C# 3D game (*Skeleton Gift Chase: School of Surprises*).
+- [**ObserverPatternVintedAPI**](https://github.com/ValeriaRudenko/ObserverPatternVintedAPI) — Java MVC & Observer pattern desktop app visualizing Vinted API data.
+- [**project-interfaces-inteligentes**](https://github.com/ValeriaRudenko/project-interfaces-inteligentes) — Unity C# 3D game (*Skeleton Gift Chase: School of Surprises*).
