@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Valeriia Rudenko 👋
 
-<!--
-**ValeriaRudenko/ValeriaRudenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer building **Android (Kotlin)** applications, **Full-Stack Web** services, and **data/security** tools.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Mobile:** Kotlin, Android SDK, Jetpack Compose
+- **Web & Backend:** JavaScript, TypeScript, React, Node.js, Express, Python, Flask
+- **Data & Security:** Python, Elasticsearch, Kibana, Grafana, Docker
+- **Other:** Java (Maven, MVC/Observer), C# / Unity, C, SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Public Projects
+- [**astrology-reality-check**](https://github.com/ValeriaRudenko/astrology-reality-check) — Empirical literature synthesis & ML audit testing marriage compatibility claims.
+- [**Flower-Shop**](https://github.com/ValeriaRudenko/Flower-Shop) — Full-stack flower e-shop with custom bouquet builder, user accounts, and admin panel.
+- [**SocialMediaWebsiteForPets**](https://github.com/ValeriaRudenko/SocialMediaWebsiteForPets) — Full-stack social media web application for pet owners.
+- [**android-words-learning-app**](https://github.com/ValeriaRudenko/android-words-learning-app) — Kotlin Android vocabulary-learning app with an accompanying web server.
+- [**ObserverPaternVintedAPI**](https://github.com/ValeriaRudenko/ObserverPaternVintedAPI) — Java MVC & Observer pattern desktop app visualizing Vinted API data.
+- [**project-interfaces-inteligentes-**](https://github.com/ValeriaRudenko/project-interfaces-inteligentes-) — Unity C# 3D game (*Skeleton Gift Chase: School of Surprises*).
