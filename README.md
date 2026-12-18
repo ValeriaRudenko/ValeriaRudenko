@@ -9,6 +9,7 @@ Software & AI Engineer building **AI-powered systems**, **Android (Kotlin)** app
 - **Other:** Java (Maven, MVC/Observer), C# / Unity, C, SQL
 
 ### 📌 Featured Public Projects
+- [**photo-analyzer**](https://github.com/ValeriaRudenko/photo-analyzer) — Microservices photo selection & CV quality analyzer (React/TypeScript, Flask, MediaPipe, Docker, Playwright).
 - [**astrology-reality-check**](https://github.com/ValeriaRudenko/astrology-reality-check) — Empirical literature synthesis & ML audit testing marriage compatibility claims.
 - [**Flower-Shop**](https://github.com/ValeriaRudenko/Flower-Shop) — Full-stack flower e-shop with custom bouquet builder, user accounts, and admin panel.
 - [**SocialMediaWebsiteForPets**](https://github.com/ValeriaRudenko/SocialMediaWebsiteForPets) — Full-stack social media web application for pet owners.
