@@ -2,6 +2,10 @@
 
 Software & AI Engineer building **AI-powered systems**, **Android (Kotlin)** applications, **Full-Stack Web** services, and **data/security** tools.
 
+### 🤖 AI-Native Engineering Workflow
+- Orchestrating coding agents (**Claude Code**, **Cursor**) for rapid prototyping and full-stack feature delivery.
+- Enforcing production guardrails: strict typing, automated E2E/unit testing (**Playwright**, **pytest**), Docker isolation, and manual diff/security review before merge.
+
 ### 🛠 Tech Stack
 - **Mobile:** Kotlin, Android SDK, Jetpack Compose
 - **Web & Backend:** JavaScript, TypeScript, React, Node.js, Express, Python, Flask
